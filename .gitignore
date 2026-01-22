@@ -1,0 +1,14 @@
+node_modules/
+dist/
+target/
+.idea/
+*.log
+.DS_Store
+*.mp4
+*.webm
+*.gif
+*.png
+!examples/assets/*.png
+out/
+.env
+.env.local
